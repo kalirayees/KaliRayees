@@ -22,16 +22,16 @@
 
 ### Programming Languages
 
-- Python (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-- Bash (https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash)
-- C (https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c)
-- SQL (https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=database&logoColor=white)
+- Python <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+- Bash <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash">
+- C <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c">
+- SQL <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=database&logoColor=white">
 
 ### Operating Systems
 
-- Linux (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-- Windows (https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
-- macOS (https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple)
+- Linux <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+- Windows <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows">
+- macOS <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple">
 
 ### 🌐 Networking
 
